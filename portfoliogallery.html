@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Gallery</title>
+
+    <style>
+        * {
+          
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 40px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 40px auto;
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+       .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item h3 {
+            text-align: center;
+            padding: 15px 10px 5px;
+            color: #333;
+        }
+
+        .gallery-item p {
+            text-align: center;
+            padding: 10px;
+            color: #777;
+        }
+
+    
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Welcome to My Creative Gallery</p>
+    </header>
+
+    <div class="container">
+
+        <h2>My Projects</h2>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img src="https://www.training.com.au/wp-content/uploads/Web-designer-1.jpeg" alt="Web Design">
+                <h3>Web Design</h3>
+                <p>Creative Website Design</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://m.media-amazon.com/images/I/71ORq5oAwnL._AC_UF894,1000_QL80_.jpg" alt="Photography">
+                <h3>Photography</h3>
+                <p>Nature Photography</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://img.magnific.com/free-photo/still-life-graphic-design-day_52683-160827.jpg?semt=ais_hybrid&w=740&q=80" alt="Graphic Design">
+                <h3>Graphic Design</h3>
+                <p>Creative Graphic Artwork</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://assets.justinmind.com/wp-content/uploads/2020/02/dashboard-example-applify.png" alt="Dashboard">
+                <h3>Dashboard Design</h3>
+                <p>Website Dashboard UI</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzQ6dIEqIDftsdbL2a0LCuPE5Lo2qGsxfMEQ3ZznqY38Aid9g-PQ9VBFE&s=10" alt="Travel">
+                <h3>Travel Photography</h3>
+                <p>Beautiful Travel Moments</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://img.magnific.com/premium-vector/kettle-pos-branding-packaging-mockup_1231231-202.jpg?semt=ais_hybrid&w=740&q=80" alt="Brand Design">
+                <h3>Brand Design</h3>
+                <p>Logo and Branding</p>
+            </div>
+
+        </div>
+    </div>
+
+   
+</html>
